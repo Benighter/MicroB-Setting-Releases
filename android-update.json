@@ -1,0 +1,19 @@
+{
+  "appName": "MicroB Setting",
+  "packageId": "app.revanced.android.gms",
+  "versionName": "1.0.0",
+  "versionCode": 250932010,
+  "releaseTag": "v1.0.0",
+  "apkFileName": "MicroB-Setting-1.0.0.apk",
+  "downloadUrl": "https://github.com/Benighter/MicroB-Setting-Releases/releases/download/v1.0.0/MicroB-Setting-1.0.0.apk",
+  "sha256": "a0feca4d2882646f15c2c1c48710f187cf01671260f72fe25cd40d12903266ad",
+  "signerSha256": "B3:0A:A5:7A:CD:37:EA:8C:10:A3:26:47:D0:80:5E:B0:2F:AD:CF:2E:6F:61:0F:EB:2C:1F:47:15:AE:76:52:F5",
+  "publishedAt": "2026-11-28T13:05:00Z",
+  "releaseNotes": [
+    "Rebranded completely as MicroB Setting with consistent naming and custom emerald icons.",
+    "Self-built and signed with your private Benighter Software 4096-bit release key.",
+    "Stripped 23 sensitive permissions (Camera, Contacts, SMS, Location, Storage, Phone State, Bluetooth, NFC, Sensors, Overlay).",
+    "Added Privacy & Trust Audit screen with live certificate proof and local request log.",
+    "Added Check for Updates with SHA-256 verification and What's New release notes."
+  ]
+}
